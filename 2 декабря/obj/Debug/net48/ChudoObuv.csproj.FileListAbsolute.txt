@@ -1,0 +1,17 @@
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\bin\Debug\net48\ChudoObuv.exe.config
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\bin\Debug\net48\ChudoObuv.exe
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\bin\Debug\net48\ChudoObuv.pdb
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\ChudoObuv.csproj.AssemblyReference.cache
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\MainWindow.baml
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\Views\LoginWindow.baml
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\App.baml
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\MainWindow.g.cs
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\Views\LoginWindow.g.cs
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\App.g.cs
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\ChudoObuv_MarkupCompile.cache
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\ChudoObuv.g.resources
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\ChudoObuv.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\ChudoObuv.csproj.CoreCompileInputs.cache
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\ChudoObuv.exe
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\ChudoObuv.pdb
+C:\Users\idi14\Downloads\ChudoObuv_Project_VS2022_FIX\obj\Debug\net48\ChudoObuv.exe.config

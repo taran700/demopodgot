@@ -1,0 +1,3 @@
+using System.Windows;
+using ChudoObuv.Data;
+namespace ChudoObuv.Views { public partial class LoginWindow : Window { public LoginWindow(){InitializeComponent(); LoginBox.Focus();} private void Enter_Click(object s,RoutedEventArgs e){var u=Db.Login(LoginBox.Text.Trim()); if(u==null){ErrorText.Text="Логин не найден";return;} new MainWindow(u).Show(); Close();} private void Guest_Click(object s,RoutedEventArgs e){new MainWindow(null).Show();Close();} } }
