@@ -1,0 +1,30 @@
+<Application x:Class="_3decabra.App"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ StartupUri="MainWindow.xaml">
+ <Application.Resources>
+  <SolidColorBrush x:Key="InkBrush" Color="#263238"/>
+  <SolidColorBrush x:Key="AccentBrush" Color="#70B2AF"/>
+  <SolidColorBrush x:Key="SoftBrush" Color="#D2F6E7"/>
+  <Style TargetType="Button">
+   <Setter Property="Padding" Value="12,8"/><Setter Property="Margin" Value="3"/>
+   <Setter Property="FontSize" Value="13"/><Setter Property="Foreground" Value="#263238"/>
+   <Setter Property="Background" Value="#D2F6E7"/><Setter Property="BorderBrush" Value="#70B2AF"/>
+   <Setter Property="BorderThickness" Value="1"/><Setter Property="Cursor" Value="Hand"/>
+  </Style>
+  <Style x:Key="AccentButton" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+   <Setter Property="Background" Value="#70B2AF"/><Setter Property="Foreground" Value="White"/>
+  </Style>
+  <Style TargetType="TextBox">
+   <Setter Property="Padding" Value="8"/><Setter Property="FontSize" Value="14"/>
+   <Setter Property="BorderBrush" Value="#70B2AF"/><Setter Property="BorderThickness" Value="1"/>
+  </Style>
+  <Style TargetType="DataGrid">
+   <Setter Property="Background" Value="White"/><Setter Property="AlternatingRowBackground" Value="#F4FBF8"/>
+   <Setter Property="GridLinesVisibility" Value="Horizontal"/><Setter Property="CanUserAddRows" Value="False"/>
+   <Setter Property="AutoGenerateColumns" Value="True"/><Setter Property="IsReadOnly" Value="True"/>
+   <Setter Property="RowHeight" Value="40"/><Setter Property="FontSize" Value="13"/>
+   <Setter Property="SelectionMode" Value="Single"/><Setter Property="SelectionUnit" Value="FullRow"/>
+  </Style>
+ </Application.Resources>
+</Application>

@@ -1,0 +1,44 @@
+<Window x:Class="_3decabra.MainWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Чудо Обувь — каталог и заказы" Height="720" Width="1180"
+ MinHeight="600" MinWidth="900" WindowStartupLocation="CenterScreen"
+ Background="White" FontFamily="Calibri">
+ <Grid>
+  <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+  <Border Background="#D2F6E7" Padding="14">
+   <DockPanel>
+    <Image Source="Images/picture.png" Width="92" Height="58" Stretch="Uniform" DockPanel.Dock="Left" Margin="0,0,14,0"/>
+    <StackPanel VerticalAlignment="Center">
+     <TextBlock Text="Чудо Обувь" FontSize="24" FontWeight="Bold" Foreground="#263238"/>
+     <TextBlock Text="Каталог обуви и управление заказами" Foreground="#526765"/>
+    </StackPanel>
+    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+     <TextBox x:Name="LoginBox" Width="170" Height="34" ToolTip="Логин пользователя"/>
+     <Button Content="Войти" Click="Login_Click" Style="{StaticResource AccentButton}"/>
+     <Button Content="Гость" Click="Guest_Click"/>
+    </StackPanel>
+   </DockPanel>
+  </Border>
+  <DockPanel Grid.Row="1" Margin="12">
+   <StackPanel Orientation="Horizontal" DockPanel.Dock="Left">
+    <Button Content="Каталог" Click="Guest_Click"/>
+    <Button x:Name="OrdersButton" Content="Заказы" Click="Orders_Click" IsEnabled="False"/>
+    <Button x:Name="DetailsButton" Content="Состав заказа" Click="Details_Click" IsEnabled="False"/>
+   </StackPanel>
+   <TextBlock x:Name="UserInfo" Text="Гость" VerticalAlignment="Center" Margin="12,0"/>
+   <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
+    <TextBox x:Name="SearchBox" Width="210" Height="34" ToolTip="Поиск по модели" TextChanged="Search_Changed"/>
+    <Button Content="Обновить" Click="Refresh_Click"/>
+    <Button x:Name="OrderButton" Content="Заказать" Click="Order_Click" IsEnabled="False" Style="{StaticResource AccentButton}"/>
+    <Button x:Name="DeleteButton" Content="Удалить" Click="Delete_Click" IsEnabled="False"/>
+    <Button x:Name="EditButton" Content="Изменить количество" Click="Edit_Click" IsEnabled="False"/>
+   </StackPanel>
+  </DockPanel>
+  <Border Grid.Row="2" Margin="12,0,12,10" BorderBrush="#70B2AF" BorderThickness="1" Padding="6">
+   <DataGrid x:Name="GridData" LoadingRow="GridData_LoadingRow"/>
+  </Border>
+  <TextBlock Grid.Row="3" Text="Для входа используется только логин из списка пользователей. Пароль не требуется."
+   Margin="14,0,14,12" Foreground="#526765"/>
+ </Grid>
+</Window>
