@@ -1,0 +1,81 @@
+﻿<Window x:Class="_4decabra.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Управление магазином" Height="720" Width="1200"
+        MinHeight="520" MinWidth="850" WindowStartupLocation="CenterScreen">
+    <Grid Background="#F3F5F8">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Border Grid.Row="0"  Padding="18">
+            <DockPanel LastChildFill="True">
+                <TextBlock Text="УПРАВЛЕНИЕ МАГАЗИНОМ ЧУДО-ОБУВЬ" Foreground="Black"
+                           FontSize="20" FontWeight="Bold" VerticalAlignment="Center"/>
+            </DockPanel>
+        </Border>
+        <Border Grid.Row="1" Background="White" Padding="12" BorderBrush="#DCE2EA" BorderThickness="0,0,0,1">
+            <StackPanel>
+                <TextBlock Text="Строка подключения к SQL Server" FontWeight="SemiBold" Margin="0,0,0,6"/>
+                <DockPanel LastChildFill="True">
+                    <Button x:Name="ConnectButton" Content="Подключиться" Width="135" Height="34"
+                            DockPanel.Dock="Right" Margin="10,0,0,0" Click="ConnectButton_Click"/>
+                    <TextBox x:Name="ConnectionStringBox" Height="34" VerticalContentAlignment="Center"
+                             Text="Server=(localdb)\MSSQLLocalDB;Database=4decabra;Trusted_Connection=True;TrustServerCertificate=True;"/>
+                </DockPanel>
+            </StackPanel>
+        </Border>
+        <Grid Grid.Row="2" Margin="14">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="190"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Border Grid.Column="0" Background="White" CornerRadius="8" Padding="10" Margin="0,0,12,0">
+                <StackPanel>
+                    <TextBlock Text="РАЗДЕЛЫ" FontWeight="Bold" Foreground="#64748B" Margin="4,4,4,12"/>
+                    <Button Content="Товары" Tag="Products" Click="NavigationButton_Click" Margin="0,3" Height="42"/>
+                    <Button Content="Склад" Tag="Stock" Click="NavigationButton_Click" Margin="0,3" Height="42"/>
+                    <Button Content="Заказы" Tag="Orders" Click="NavigationButton_Click" Margin="0,3" Height="42"/>
+                    <Button Content="Пользователи" Tag="Users" Click="NavigationButton_Click" Margin="0,3" Height="42"/>
+                    <Button Content="Категории" Tag="Categories" Click="NavigationButton_Click" Margin="0,3" Height="42"/>
+                    <Separator Margin="0,14"/>
+                    <TextBlock Text="Выберите раздел после подключения к базе данных."
+                               TextWrapping="Wrap" Foreground="#64748B" Margin="4"/>
+                </StackPanel>
+            </Border>
+            <Border Grid.Column="1" Background="White" CornerRadius="8" Padding="14">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <TextBlock x:Name="SectionTitle" Text="Подключитесь к базе данных"
+                               FontSize="21" FontWeight="Bold" Foreground="#202B3C" Margin="0,0,0,12"/>
+                    <DockPanel Grid.Row="1" Margin="0,0,0,12">
+                        <Button x:Name="SaveButton" Content="Сохранить изменения" Width="165" Height="34"
+                                DockPanel.Dock="Right" Margin="10,0,0,0" Click="SaveButton_Click"
+                                IsEnabled="False"/>
+                        <ComboBox x:Name="FilterBox" Width="220" Height="34" Margin="10,0,0,0"
+                                  DockPanel.Dock="Right" SelectionChanged="FilterBox_SelectionChanged"
+                                  IsEnabled="False"/>
+                        <TextBox x:Name="SearchBox" Height="34" VerticalContentAlignment="Center"
+                                 ToolTip="Поиск по данным раздела" TextChanged="SearchBox_TextChanged"
+                                 IsEnabled="False"/>
+                    </DockPanel>
+                    <DataGrid x:Name="DataGridView" Grid.Row="2" AutoGenerateColumns="True"
+                              IsReadOnly="False" CanUserAddRows="False" CanUserDeleteRows="False"
+                              HeadersVisibility="Column" GridLinesVisibility="Horizontal"
+                              AlternatingRowBackground="#F5F7FA" RowBackground="White"
+                              BorderBrush="#DCE2EA" BorderThickness="1"
+                              AutoGeneratingColumn="DataGridView_AutoGeneratingColumn"/>
+                </Grid>
+            </Border>
+        </Grid>
+        <Border Grid.Row="3"  Padding="8">
+            <TextBlock x:Name="StatusText" Text="Не подключено" Foreground="Red"/>
+        </Border>
+    </Grid>
+</Window>
